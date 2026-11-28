@@ -10,6 +10,7 @@ langchain
 langchain-core
 langgraph
 langchain-text-splitters
+langchain_community
 
 # ==========================================
 # OpenAI GPT
@@ -32,6 +33,11 @@ langchain-groq
 # Local LLM / Ollama
 # ==========================================
 langchain-ollama
+
+# ==========================================
+# Tavily
+# ==========================================
+langchain_tavily
 
 # ==========================================
 # Hugging Face integrations
