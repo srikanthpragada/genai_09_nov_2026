@@ -1,7 +1,7 @@
 import asyncio
 from fastmcp import Client
 
-client = Client("http://localhost:9999/mcp")
+client = Client("http://localhost:8000/mcp")
 
 async def sayhello(name: str):
    async with client:
