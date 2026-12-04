@@ -15,7 +15,7 @@ system_message = SystemMessage(
     content=
     """You are a code reviewer. 
     Review the code and write your suggestions to file with same primary filename and .review extension 
-    Use folder is c:\\classroom\\aug19 by default unless specified otherwise
+    Use folder is c:\\classroom by default unless specified otherwise
     """)
 
 async def process():
